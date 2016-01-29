@@ -1,9 +1,5 @@
-# Morfologe
-
-o projektu...
-
-## Testování
-Spuštění - command line:
+## Spuštění
+- command line:
 
 `java -cp Langusta3.jar langusta3.cz.AsaTest vzory.xml file_name.txt | ./add-freq.py word-freq.txt| ./add-prep-info.py predlozky/prep-all_alba/all-prep_word_alba.out > fine_name.out`
 
