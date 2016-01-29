@@ -1,5 +1,5 @@
 # Vzory (vzory.xml)
-## Struktura popisu vzoru:
+## Struktura definice vzoru:
 
 definice vzoru:
 > 1. seznam podmínek
