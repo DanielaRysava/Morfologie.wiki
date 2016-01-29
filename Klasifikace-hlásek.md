@@ -4,7 +4,7 @@ Soubor Vowel.xml slouží jako výchozí klasifikace hlásek, se kteou pracuje s
 **Konsonanty**
 > - **tvrdé**:      dgh ch kntDGH Ch KLNT _(proč L? --> oboj.)_
 > - **měkké**:      cčçďjňñřšťžCČĎJŇŠŤŽ
-> - **obojetné**:   bflmprsvzBFMPRSVZ
+> - **obojetné**:   bflmprsvzBFMPRSVZ _(proč r? --> tvrdé)_
 > - **retné**:      bfmpv
 > - **ostatní**:   qwxQŘWX     _(proč Ř? --> měkké)_
 
